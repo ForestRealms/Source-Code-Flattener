@@ -19,7 +19,6 @@ private final static FileProcessor fileProcessor = new DefaultFileProcessor(FILE
 ```shell
 mvn compile
 java -cp target/classes org.glowberry.flattener.SourceCodeFlattener
-+
 ```
 
 4. **Get organized output** in `source-code.txt` with clear file boundaries.
